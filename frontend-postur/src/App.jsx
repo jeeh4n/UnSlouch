@@ -17,7 +17,7 @@ import { playBeep } from "./lib/utils";
 import ConfirmDialog from "./components/ConfirmDialog";
 import { Routes, Route, Navigate, useNavigate, useLocation } from "react-router-dom";
 
-const API_URL = "http://127.0.0.1:8000";
+const API_URL = import.meta.env.VITE_API_URL || "http://127.0.0.1:8000";
 
 const PATH_TO_PAGE = {
   "/dashboard": "Dashboard",

@@ -1,8 +1,8 @@
-// Variabel untuk membatasi frekuensi pengiriman ke API (throttle) & mencegah antrean request
 let lastAnalyzeTime = 0;
 let isAnalyzing = false;
 const ANALYZE_INTERVAL_MS = 150;
 const CAPTURE_MAX_WIDTH = 320;
+const API_URL = import.meta.env.VITE_API_URL || "http://127.0.0.1:8000";
 
 export async function detectPose(video, timestamp, canvas, token) {
   if (!token || !video || video.readyState < 2 || !canvas) return null;
@@ -43,7 +43,7 @@ export async function detectPose(video, timestamp, canvas, token) {
     const formData = new FormData();
     formData.append("file", imageBlob, "frame.jpg");
 
-    const res = await fetch("http://127.0.0.1:8000/analyze", {
+    const res = await fetch(`${API_URL}/analyze`, {
       method: "POST",
       headers: { Authorization: `Bearer ${token}` },
       body: formData,
