@@ -172,7 +172,7 @@ export default function History({ sessions, alertHistory = [], onDelete, onDelet
     : { icon: "history", title: "Belum ada sesi tersimpan", text: "Selesaikan satu sesi pemantauan dan riwayatnya akan muncul di sini." };
 
   const head = isAlert
-    ? { title: "Riwayat Peringatan Postur", text: "Saat model AI mendeteksi postur buruk" }
+    ? { title: "Riwayat Peringatan Postur", text: "Saat model mendeteksi postur buruk" }
     : { title: "Log Sesi Kamera", text: "Sesi pemantauan yang sudah selesai" };
 
   return (
