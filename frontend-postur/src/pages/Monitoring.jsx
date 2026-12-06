@@ -395,7 +395,7 @@ export default function Monitoring({ camera, settings, posture, landmarks = null
                   textAlign: "left",
                 }}
               >
-                Hasil deteksi otomatis oleh model AI.
+                Hasil deteksi otomatis oleh model.
               </p>
             </div>
           </div>
